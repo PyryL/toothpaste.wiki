@@ -7,14 +7,14 @@ The development of the service is split into smaller units which are then groupp
 
 ### Milestone II – editing
 
-* users can sign up and log in
-* paste created by a logged-in user can be edited later
-* paste has publicity value (listed on the front page / accessable with token / only visible to owner)
+* ~~users can sign up and log in~~ ([e822e05](https://github.com/PyryL/toothpaste/commit/e822e05af11050f4704d64947beda6b00be16033))
+* ~~paste created by a logged-in user can be edited later~~ ([cb53bcd](https://github.com/PyryL/toothpaste/commit/cb53bcd6b85f339258c189208561f832c5d9caec))
+* ~~paste has publicity value (listed on the front page / only visible to owner)~~ ([29810d8](https://github.com/PyryL/toothpaste/commit/29810d8bf0726f43ea7cfdce235e5cf724685559))
 
 ### Milestone III – collaboration
 
 * paste created by an anonymous user can be edited and removed later with owner-level token
-* editors can create edit-level tokens
+* owner can create view and edit tokens
 * viewers can write and see chat messages
 * logged-in users can vote
 
