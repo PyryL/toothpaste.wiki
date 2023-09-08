@@ -2,8 +2,8 @@ The development of the service is split into smaller units which are then groupp
 
 ### Milestone I – basic functionality
 
-* shows static public paste from the database by ID
-* new pastes can be created by anonymous users (and cannot be further edited)
+* ~~shows static public paste from the database by ID~~ ([b1a58ad](https://github.com/PyryL/toothpaste/commit/b1a58ade13ab4ccb751c7b4b399a83cbe944e843))
+* ~~new pastes can be created by anonymous users (and cannot be further edited)~~ ([c889d0e](https://github.com/PyryL/toothpaste/commit/c889d0eabb7cc12916c208db3fe1853945ad98ef))
 
 ### Milestone II – editing
 
