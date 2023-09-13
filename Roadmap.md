@@ -13,13 +13,18 @@ The development of the service is split into smaller units which are then groupp
 
 ### Milestone III – collaboration
 
-* paste created by an anonymous user can be edited and removed later with owner-level token
-* owner can create view and edit tokens
+* ~~paste created by an anonymous user can be edited later with owner-level token~~ ([8da54df](https://github.com/PyryL/toothpaste/commit/8da54dfa6a5154cb7b5e6ffc74ec6bdf009bda95))
+* ~~owner can create view and modify tokens~~ ([1a39565](https://github.com/PyryL/toothpaste/commit/1a395651d43b9b08ad889acce8c2524961b0b81c))
 * viewers can write and see chat messages
 * logged-in users can vote
 
-### Milestone IV – final touches
+### Milestone IV – deeper functionality
 
+* paste can be removed by modifier-level user
 * paste can be encrypted
+* modify-token can be re-generated for security
+
+### Milestone V – final touches
+
 * loggen-in user can optionally start using two-factor authentication
 * improved user interface
