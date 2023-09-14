@@ -17,7 +17,7 @@ The development of the service is split into smaller units which are then groupp
 * ~~owner can create view and modify tokens~~ ([1a39565](https://github.com/PyryL/toothpaste/commit/1a395651d43b9b08ad889acce8c2524961b0b81c))
 * ~~viewers can write and see chat messages~~ ([abd6865](https://github.com/PyryL/toothpaste/commit/abd68650b8854fae8c4d3bceb5d5049b095da0fe))
 * ~~paste owner can remove any chat messages~~ ([d5aa950](https://github.com/PyryL/toothpaste/commit/d5aa950396b2670baa05792094f62cdd8480a44a))
-* logged-in users can vote
+* ~~logged-in users can vote~~ ([0d7ed51](https://github.com/PyryL/toothpaste/commit/0d7ed51fc6f7f60be279b27c1c683bb328491d10))
 
 ### Milestone IV – deeper functionality
 
