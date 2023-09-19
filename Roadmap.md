@@ -23,7 +23,7 @@ The development of the service is split into smaller units which are then groupp
 
 * ~~paste can be removed by modifier-level user~~ ([7cfc39e](https://github.com/PyryL/toothpaste/commit/7cfc39e6cbe06883d4d005a9a0a1f361df32f078))
 * ~~paste can be encrypted~~ ([cdfe1af](https://github.com/PyryL/toothpaste/commit/cdfe1af75b777c55763145e39911d09179c79dd3))
-* modify-token can be re-generated for security
+* ~~modify-token can be re-generated for security~~ ([b78fe89](https://github.com/PyryL/toothpaste/commit/b78fe891fad40fb1e4eff428a72445e39ce9c279))
 
 ### Milestone V – final touches
 
