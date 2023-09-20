@@ -27,7 +27,7 @@ The development of the service is split into smaller units which are then groupp
 
 ### Milestone V – final touches
 
-* proper user input validation
-* loggen-in user can optionally start using two-factor authentication
+* ~~proper user input validation~~ ([b24b45d](https://github.com/PyryL/toothpaste/commit/b24b45dcfe569c221e7c68d49ddab11ff33ee99a))
+* ~~loggen-in user can optionally start using two-factor authentication~~ ([544b99f](https://github.com/PyryL/toothpaste/commit/544b99f17ed6e77a28be350a5be027a9a08abdca))
 * improved user interface
 * improved docs and technical debt paid back
