@@ -30,4 +30,4 @@ The development of the service is split into smaller units which are then groupp
 * ~~proper user input validation~~ ([b24b45d](https://github.com/PyryL/toothpaste/commit/b24b45dcfe569c221e7c68d49ddab11ff33ee99a))
 * ~~loggen-in user can optionally start using two-factor authentication~~ ([544b99f](https://github.com/PyryL/toothpaste/commit/544b99f17ed6e77a28be350a5be027a9a08abdca))
 * ~~improved user interface~~ ([2cea8ea](https://github.com/PyryL/toothpaste/commit/2cea8ea109169ddb33d0941cf118288f6d9b694d))
-* improved docs and technical debt paid back ([57e5603](https://github.com/PyryL/toothpaste/commit/57e56037771b5bd5efffa29780b7a4b65eaab187))
+* ~~improved docs and technical debt paid back~~ ([57e5603](https://github.com/PyryL/toothpaste/commit/57e56037771b5bd5efffa29780b7a4b65eaab187))
